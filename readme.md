@@ -1,4 +1,4 @@
-##pccf-r
+## pccf-r
 
 Basic instructions to run the Postal Code Conversion File Plus (PCCF+) from Statistics Canada using R.
 
